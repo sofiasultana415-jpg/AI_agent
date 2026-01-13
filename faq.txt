@@ -1,0 +1,11 @@
+Q: What are your clinic hours?
+A: Our clinic is open Monday to Saturday, 9 AM to 7 PM.
+
+Q: How can I book an appointment?
+A: You can book an appointment by calling +91-XXXXXXXXXX or via our website.
+
+Q: Which doctors are available?
+A: We have Dr. Rao (Cardiologist), Dr. Priya (Dermatologist), and Dr. Kumar (Pediatrician).
+
+Q: Do you offer online consultations?
+A: Yes, we offer video consultations via our website platform.
